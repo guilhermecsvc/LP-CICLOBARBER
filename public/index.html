@@ -69,7 +69,7 @@ nav a:hover{color:var(--of)}
 .pt button[aria-pressed=true]{background:var(--li);color:#111315}
 .pt .pb{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:99px;background:rgba(201,242,100,.16);color:var(--li);letter-spacing:.02em}
 .pt button[aria-pressed=true] .pb{background:#111315;color:var(--li)}
-.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;align-items:stretch}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:860px;margin-inline:auto;margin-top:34px;align-items:stretch}
 .pc{position:relative;background:var(--gr);border:1px solid var(--ln);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column}
 .pc.ft{border-color:var(--li);box-shadow:0 0 0 1px var(--li),0 18px 50px rgba(201,242,100,.08)}
 .pc h3{font-size:1.35rem;margin:0}
@@ -574,7 +574,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 
 <section id="planos" data-per="m" aria-labelledby="pl-h"><div class="w">
 <h2 class="rv" id="pl-h">Escolha o plano para o tamanho da sua barbearia.</h2>
-<p class="rv" style="color:var(--pr);max-width:680px;margin-top:12px">O CicloBarber não é agenda online: funciona junto com a agenda que você já usa. O envio das mensagens é feito por você, pelo WhatsApp.</p>
+<p class="rv" style="color:var(--pr);max-width:680px;margin-top:12px">O CicloBarber sugere a mensagem e abre o seu WhatsApp. O envio é feito por você.</p>
 <div class="pt" role="group" aria-label="Período de cobrança">
 <button type="button" aria-pressed="true" data-per="m">Mensal</button>
 <button type="button" aria-pressed="false" data-per="a">Anual <span class="pb">2 meses grátis</span></button>
@@ -585,9 +585,9 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <article class="pc rv" style="--i:0" aria-labelledby="pn-e">
 <h3 id="pn-e">Essencial</h3>
 <p class="pf">Para o barbeiro que trabalha sozinho.</p>
-<p class="pr"><span class="pm"><b>R$ 49</b>/mês</span><span class="pa"><b>R$ 490</b>/ano</span></p>
-<p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 40,83/mês. Você paga 10 meses e usa 12.</span></p>
-<ul><li>1 barbeiro, até 300 clientes ativos e histórico de cortes</li><li>Ritmo de cada cliente e painel “quem merece atenção agora”</li><li>Resgate de atrasados e sumidos, com mensagem pronta para o WhatsApp</li><li>Receita do mês, ticket médio e receita em risco</li></ul>
+<p class="pr"><span class="pm"><b>R$ 59</b>/mês</span><span class="pa"><b>R$ 590</b>/ano</span></p>
+<p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 49,17/mês. Você paga 10 meses e usa 12.</span></p>
+<ul><li>1 barbeiro, até 300 clientes ativos e histórico de cortes</li><li>Ritmo de cada cliente e painel “quem merece atenção agora”</li><li>Resgate de atrasados e sumidos, com mensagem pronta para o WhatsApp</li><li>Receita do mês, ticket médio e receita em risco</li><li>Agenda da barbearia: horários de trabalho, marcar e encaixar clientes, bloquear folgas, e o horário concluído vira atendimento sozinho (entra no histórico, no caixa e no ritmo do cliente).</li><li>Suporte pelo WhatsApp (resposta em até 1 dia útil)</li></ul>
 <a class="btn s" href="#contato" data-plano="Essencial" data-cta="plano_essencial">Contratar Essencial<span class="sro"> (continua para a contratação)</span></a>
 </article>
 
@@ -595,22 +595,11 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <span class="pbd">Recomendado</span>
 <h3 id="pn-p">Profissional</h3>
 <p class="pf">Para a barbearia com equipe pequena.</p>
-<p class="pr"><span class="pm"><b>R$ 89</b>/mês</span><span class="pa"><b>R$ 890</b>/ano</span></p>
-<p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 74,17/mês. Você paga 10 meses e usa 12.</span></p>
+<p class="pr"><span class="pm"><b>R$ 97</b>/mês</span><span class="pa"><b>R$ 970</b>/ano</span></p>
+<p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 80,83/mês. Você paga 10 meses e usa 12.</span></p>
 <p class="pl0">Tudo do Essencial, mais:</p>
-<ul><li>Até 3 barbeiros e clientes sem limite</li><li>Acesso próprio para cada barbeiro: registra os cortes, vê a própria comissão e chama clientes sumidos</li><li>Importação de clientes por planilha (até 2.000 por vez)</li><li>Mensagens com o estilo da sua barbearia e receita recuperada</li><li>Despesas, contas, caixa diário e comissões</li></ul>
+<ul><li>Até 5 barbeiros e clientes sem limite</li><li>Acesso próprio para cada barbeiro: registra os cortes, vê a própria comissão e chama clientes sumidos</li><li>Importação de clientes por planilha (até 2.000 por vez)</li><li>Mensagens com o estilo da sua barbearia e receita recuperada</li><li>Despesas, contas, caixa diário e comissões</li><li>Agenda para até 5 barbeiros, cada um com seus horários</li><li>Suporte prioritário (resposta em até 4 horas úteis)</li></ul>
 <a class="btn p" href="#contato" data-plano="Profissional" data-cta="plano_profissional">Contratar Profissional<span class="sro"> (continua para a contratação)</span></a>
-</article>
-
-<article class="pc rv" style="--i:2" aria-labelledby="pn-q">
-<span class="pbd soon">Em breve</span>
-<h3 id="pn-q">Equipe</h3>
-<p class="pf">Para a barbearia grande.</p>
-<p class="pr"><span class="pm"><b>R$ 149</b>/mês</span><span class="pa"><b>R$ 1.490</b>/ano</span></p>
-<p class="pq"><span class="pm">Disponível em breve.</span><span class="pa">Você paga 10 meses e usa 12. Disponível em breve.</span></p>
-<p class="pl0">Tudo do Profissional, mais:</p>
-<ul><li>Barbeiros sem limite</li><li>Acesso ao app para todos os barbeiros, sem limite</li><li>Suporte prioritário</li></ul>
-<a class="btn s" href="#contato" data-plano="Equipe" data-cta="plano_equipe_aviso">Quero ser avisado<span class="sro"> sobre o plano Equipe (abre o WhatsApp)</span></a>
 </article>
 
 </div>
@@ -621,7 +610,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <li>Pague na página segura do Asaas (Pix, boleto ou cartão).</li>
 <li>Pagamento confirmado, o plano é liberado.</li>
 </ol>
-<div id="regras" hidden><ul><li>Cancele quando quiser, pelo app. O acesso vai até o fim do período já pago.</li><li>Reembolso integral em até 7 dias após a primeira contratação. Depois disso, não há reembolso proporcional, inclusive no plano anual.</li><li>Ao fim do período, a conta fica só para leitura por 30 dias, com opção de exportar seus dados. Depois, os dados são excluídos.</li><li>Suporte pelo WhatsApp em horário comercial (segunda a sexta, das 9h às 18h), com resposta em até 1 dia útil nos planos Essencial e Profissional.</li></ul></div>
+<div id="regras" hidden><ul><li>Cancele quando quiser, pelo app. O acesso vai até o fim do período já pago.</li><li>Reembolso integral em até 7 dias após a primeira contratação. Depois disso, não há reembolso proporcional, inclusive no plano anual.</li><li>Ao fim do período, a conta fica só para leitura por 30 dias, com opção de exportar seus dados. Depois, os dados são excluídos.</li><li>Suporte pelo WhatsApp em horário comercial (segunda a sexta, das 9h às 18h): resposta em até 1 dia útil no Essencial e em até 4 horas úteis no Profissional.</li></ul></div>
 </div>
 <p class="rv" style="text-align:center;color:var(--pr);font-size:.92rem;margin:10px auto 0;max-width:640px">Reembolso integral em até 7 dias após o primeiro pagamento, e cancelamento a qualquer momento pelo app. Detalhes nos <a href="/termos" style="color:var(--li)">Termos de Uso</a>.</p>
 </div></section>
@@ -630,7 +619,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <div>
 <h2>Ficou com dúvida?</h2>
 <div class="faq4">
-<details><summary>O CicloBarber é uma agenda?</summary><p>Não. Ele funciona junto com a agenda que você já usa e foca no ciclo de retorno da clientela.</p></details>
+<details><summary>Preciso registrar os atendimentos?</summary><p>Sim. Quanto mais cortes registrados, mais precisa fica a visão de retorno de cada cliente.</p></details>
 <details><summary>Como ele sabe quem está atrasado?</summary><p>Compara o tempo desde o último corte com o ritmo habitual de cada cliente, a partir dos atendimentos que você registra.</p></details>
 <details><summary>Ele envia mensagens pelo WhatsApp?</summary><p>Ele sugere o texto e abre o WhatsApp com a mensagem pronta. O envio é feito por você, sem disparo automático.</p></details>
 <details><summary>Serve para quem trabalha sozinho?</summary><p>Sim. O plano Essencial foi pensado para o barbeiro autônomo.</p></details>
@@ -698,7 +687,7 @@ var waUrl = CONFIG.WHATSAPP_NUMBER ? "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.r
   function link(a){
     var n = a.getAttribute("data-plano");
     if (CONFIG.SALES_OPEN && SLUG[n] && /^https:\/\//.test(CONFIG.APP_URL)){ a.href = appLink(n); a.removeAttribute("target"); a.removeAttribute("rel"); return; }
-    var tx = n === "Equipe" ? "Olá! Quero ser avisado quando o plano Equipe estiver disponível." : "Olá! Quero contratar o plano " + n + (per === "a" ? " anual." : " mensal.");
+    var tx = "Olá! Quero contratar o plano " + n + (per === "a" ? " anual." : " mensal.");
     if (CONFIG.WHATSAPP_NUMBER){ a.href = "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.replace(/\D/g,"") + "?text=" + encodeURIComponent(tx); a.target = "_blank"; a.rel = "noopener"; }
     else { a.href = "#contato"; a.removeAttribute("target"); }
   }
@@ -710,7 +699,7 @@ var waUrl = CONFIG.WHATSAPP_NUMBER ? "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.r
   }
   btns.forEach(function(b){ b.addEventListener("click", function(){ per = b.getAttribute("data-per"); apply(true); track("plano_periodo_ciclobarber",{periodo:per}); }); });
   /* ----- botões Contratar: levam ao app (venda aberta) ou mostram aviso (venda fechada) ----- */
-  var PRICE = {Essencial:{m:"R$ 49/mês",a:"R$ 490/ano"}, Profissional:{m:"R$ 89/mês",a:"R$ 890/ano"}};
+  var PRICE = {Essencial:{m:"R$ 59/mês",a:"R$ 590/ano"}, Profissional:{m:"R$ 97/mês",a:"R$ 970/ano"}};
   var SLUG = {Essencial:"essencial", Profissional:"profissional"};
   var co = $("co");
   function appLink(plano){ return String(CONFIG.APP_URL).replace(/\/+$/,"") + "/criar-conta?plano=" + SLUG[plano] + "&periodo=" + (per === "a" ? "anual" : "mensal"); }
