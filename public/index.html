@@ -470,6 +470,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 .faq4{margin-top:22px;max-width:560px}
 .duv{text-align:center;margin:12px 0 0;font-size:.95rem}
 </style>
+<script src="/pixel.js"></script>
 </head>
 <body>
 
@@ -649,7 +650,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <div class="fb"><a class="lg" href="#topo" aria-label="CicloBarber">CicloBarber</a>
 <p>Retenção inteligente para barbearias: acompanhe o ciclo de retorno dos seus clientes e saiba quem merece atenção hoje.</p></div>
 <div><h3>Navegação</h3><ul><li><a href="#como-funciona">Como funciona</a></li><li><a href="#recursos">Benefícios</a></li><li><a href="#demo">Veja na prática</a></li><li><a href="#contato">Dúvidas</a></li></ul></div>
-<div><h3>Informações</h3><ul><li><a href="/privacidade">Política de Privacidade</a></li><li><a href="/termos">Termos de Uso</a></li></ul></div>
+<div><h3>Informações</h3><ul><li><a href="/privacidade">Política de Privacidade</a></li><li><a href="/termos">Termos de Uso</a></li><li><a href="#" data-cookie-pref>Preferências de cookies</a></li></ul></div>
 <div><h3>Contato</h3><ul><li><a href="#planos">Assinar</a></li><li id="ct" hidden></li></ul></div>
 </div>
 <div class="fbot"><p>© <span id="y"></span> CicloBarber. Todos os direitos reservados.</p><p>Os dados exibidos na demonstração são fictícios.</p></div>
@@ -675,12 +676,12 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
    CONTACT_EMAIL : e-mail de contato exibido no rodapé (opcional).
    HERO_PHOTO    : URL de uma foto real de barbearia para o fundo do topo (opcional, com permissão de uso).
    TESTIMONIALS  : [{texto:"...", nome:"..."}] — só depoimentos REAIS. Vazio = a seção não aparece. */
-var CONFIG = { APP_URL:"https://app.ciclobarber.com.br", SALES_OPEN:true, WHATSAPP_NUMBER:"5561996760101", WHATSAPP_MSG:"Olá! Quero contratar o CicloBarber.", CONTACT_EMAIL:"ciclo.barber.apoio@gmail.com", HERO_PHOTO:"", TESTIMONIALS:[] };
+var CONFIG = Object.assign(window.CONFIG || {}, { APP_URL:"https://app.ciclobarber.com.br", SALES_OPEN:true, WHATSAPP_NUMBER:"5561996760101", WHATSAPP_MSG:"Olá! Quero contratar o CicloBarber.", CONTACT_EMAIL:"ciclo.barber.apoio@gmail.com", HERO_PHOTO:"", TESTIMONIALS:[] }); /* META_PIXEL_ID vem do arquivo pixel.js (constante única) */
 var $ = function(i){ return document.getElementById(i); };
 var RM = false; /* decisão do proprietário: o movimento fica sempre ligado */
 $("y").textContent = new Date().getFullYear();
 window.dataLayer = window.dataLayer || [];
-function track(name, extra){ var d = Object.assign({event:name}, extra||{}); window.dataLayer.push(d); try{ if (typeof gtag==="function") gtag("event",name,extra||{}); if (typeof fbq==="function") fbq("trackCustom",name,extra||{}); }catch(e){} }
+function track(name, extra){ var d = Object.assign({event:name}, extra||{}); window.dataLayer.push(d); try{ if (typeof gtag==="function") gtag("event",name,extra||{}); }catch(e){} }
 document.addEventListener("click", function(e){ var a = e.target.closest("[data-cta]"); if (a) track("click_cta_ciclobarber",{cta_location:a.getAttribute("data-cta"), cta_text:(a.textContent||"").trim()||"whatsapp"}); });
 
 /* WhatsApp / contato */
@@ -716,7 +717,7 @@ var waUrl = CONFIG.WHATSAPP_NUMBER ? "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.r
   sec.querySelectorAll("[data-plano=Essencial],[data-plano=Profissional]").forEach(function(a){
     a.addEventListener("click", function(ev){
       var p = a.getAttribute("data-plano");
-      if (CONFIG.SALES_OPEN && /^https:\/\//.test(CONFIG.APP_URL)){ ev.preventDefault(); track("click_contratar_app_ciclobarber",{plano:SLUG[p], periodo:per === "a" ? "anual" : "mensal"}); window.location.href = appLink(p); return; }
+      if (CONFIG.SALES_OPEN && /^https:\/\//.test(CONFIG.APP_URL)){ ev.preventDefault(); track("click_contratar_app_ciclobarber",{plano:SLUG[p], periodo:per === "a" ? "anual" : "mensal"}); var enviado = window.cbPixel ? window.cbPixel("InitiateCheckout",{content_name:SLUG[p], periodo:per === "a" ? "anual" : "mensal"}) : false; var destino = appLink(p); setTimeout(function(){ window.location.href = destino; }, enviado ? 250 : 0); return; }
       ev.preventDefault(); openCo(p);
     });
   });
@@ -805,6 +806,14 @@ if (!RM && window.matchMedia("(pointer:fine)").matches){
 
 /* política de privacidade */
 
+/* Pixel: ViewContent quando os planos aparecem (uma vez por visita) */
+(function(){
+  var s = $("planos"); if (!s || !("IntersectionObserver" in window)) return;
+  try { if (sessionStorage.getItem("cb_vc_planos") === "1") return; } catch(e){}
+  var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (!en.isIntersecting) return; io.disconnect(); try { sessionStorage.setItem("cb_vc_planos","1"); } catch(e){} if (window.cbPixel) window.cbPixel("ViewContent",{content_name:"planos"}); }); },{threshold:0, rootMargin:"0px 0px -30% 0px"});
+  io.observe(s);
+})();
+
 /* formulário */
 var f = $("f"), m = $("m");
 f.addEventListener("submit", function(ev){
@@ -817,6 +826,7 @@ f.addEventListener("submit", function(ev){
   var url = "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.replace(/\D/g,"") + "?text=" + encodeURIComponent("Olá! Sou " + n + ". Tenho uma dúvida sobre o CicloBarber: " + d);
   track("click_duvida_whatsapp",{cta_location:"formulario_duvida"});
   window.open(url, "_blank", "noopener");
+  if (window.cbPixel) window.cbPixel("Contact");
   m.className = "msg ok"; m.textContent = "Abrimos o WhatsApp com a sua dúvida. Confirme o envio por lá; a mensagem só vai depois disso.";
 });
 </script>
