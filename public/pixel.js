@@ -108,7 +108,7 @@
       if (a) { ev.preventDefault(); mostrar(true); }
       /* Contact: clique em qualquer link para o WhatsApp */
       var w = ev.target.closest && ev.target.closest('a[href^="https://wa.me/"]');
-      if (w) window.cbPixel("Contact");
+      if (w) window.cbPixel("Contact", w.hasAttribute("data-teste") ? {content_name: "teste_gratis"} : undefined);
     });
   }
 

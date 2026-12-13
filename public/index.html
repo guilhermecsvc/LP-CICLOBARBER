@@ -86,6 +86,7 @@ nav a:hover{color:var(--of)}
 .pc li{position:relative;padding-left:26px;font-size:.94rem;color:var(--of);line-height:1.45}
 .pc li:before{content:"";position:absolute;left:2px;top:.3em;width:12px;height:7px;border-left:2px solid var(--li);border-bottom:2px solid var(--li);transform:rotate(-45deg)}
 .pc .btn{width:100%}
+.pc .btn+.btn{margin-top:10px}
 #planos[data-per=m] .pa,#planos[data-per=a] .pm{display:none}
 .pz{margin:30px 0 0;text-align:center;font-size:1.05rem;color:var(--of);font-weight:600}
 @media(max-width:900px){.pg{grid-template-columns:1fr;max-width:480px;margin-inline:auto}.pc.ft{order:-1}}
@@ -468,6 +469,8 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 .how{max-width:820px;margin:34px auto 0;padding:22px 26px;border:1px solid var(--ln);border-radius:16px;background:var(--gr)}
 .how .va{margin:0 0 6px;color:var(--am);font-weight:600}
 .how .sp{margin:8px 0 0}
+.how .tt{margin:0;font-size:1.05rem;color:var(--of)}
+.how .tt2{margin:14px 0 0;color:var(--pr);font-size:.95rem}
 .how #regras{margin-top:12px;color:var(--of);font-size:.92rem}
 .faq4{margin-top:22px;max-width:560px}
 .duv{text-align:center;margin:12px 0 0;font-size:.95rem}
@@ -641,6 +644,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <p class="pr"><span class="pm"><b>R$ 59</b>/mês</span><span class="pa"><b>R$ 590</b>/ano</span></p>
 <p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 49,17/mês. Você paga 10 meses e usa 12.</span></p>
 <ul><li>1 barbeiro, até 300 clientes ativos e histórico de cortes</li><li>Ritmo de cada cliente e painel “quem merece atenção agora”</li><li>Resgate de atrasados e sumidos, com mensagem pronta para o WhatsApp</li><li>Receita do mês, ticket médio e receita em risco</li><li>Agenda da barbearia: horários de trabalho, marcar, encaixar e remarcar clientes, bloquear folgas, marcar falta e lembrar o cliente pelo WhatsApp. O horário concluído vira atendimento sozinho e entra no histórico, no caixa e no ritmo do cliente.</li><li>Suporte pelo WhatsApp (resposta em até 1 dia útil)</li></ul>
+<a class="btn p" href="#contato" data-teste data-cta="teste_gratis_essencial">Testar grátis por 7 dias<span class="sro"> no plano Essencial</span></a>
 <a class="btn s" href="#contato" data-plano="Essencial" data-cta="plano_essencial">Assinar<span class="sro"> o plano Essencial</span></a>
 <p class="duv"><a class="lk" href="#contato" data-wa data-cta="plano_duvidas_essencial">Tirar dúvidas</a></p>
 </article>
@@ -653,33 +657,36 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
 <p class="pq"><span class="pm">Cobrança mensal.</span><span class="pa">Equivale a R$ 80,83/mês. Você paga 10 meses e usa 12.</span></p>
 <p class="pl0">Tudo do Essencial, mais:</p>
 <ul><li>Até 5 barbeiros e clientes sem limite</li><li>Acesso próprio para cada barbeiro: registra os cortes, vê a própria comissão e chama clientes sumidos</li><li>Importação de clientes por planilha (até 2.000 por vez)</li><li>Mensagens com o estilo da sua barbearia e receita recuperada</li><li>Despesas, contas, caixa diário e comissões</li><li>Agenda para até 5 barbeiros, e cada barbeiro com login vê e cuida da própria agenda.</li><li>Visão da semana e uma coluna por barbeiro</li><li>Faltas: histórico e aviso “costuma faltar”; tolerância de atraso configurável</li><li>Lista de espera: quando vaga um horário, o app mostra quem estava esperando, com a mensagem pronta</li><li>Horários vagos: sugere clientes perto da data de voltar ou atrasados, com a mensagem oferecendo o horário</li><li>Proteção da carteira: o barbeiro vê só os próprios clientes, com o WhatsApp escondido, e o dono vê quem abriu o WhatsApp de quem. Reduz o risco de o barbeiro levar sua clientela.</li><li>Suporte prioritário (resposta em até 4 horas úteis)</li></ul>
-<a class="btn p" href="#contato" data-plano="Profissional" data-cta="plano_profissional">Assinar<span class="sro"> o plano Profissional</span></a>
+<a class="btn p" href="#contato" data-teste data-cta="teste_gratis_profissional">Testar grátis por 7 dias<span class="sro"> no plano Profissional</span></a>
+<a class="btn s" href="#contato" data-plano="Profissional" data-cta="plano_profissional">Assinar<span class="sro"> o plano Profissional</span></a>
 <p class="duv"><a class="lk" href="#contato" data-wa data-cta="plano_duvidas_profissional">Tirar dúvidas</a></p>
 </article>
 
 </div>
 <div class="how rv"><p id="vend-aviso" class="va">A contratação online abre em breve. Até lá, fale com a equipe pelo WhatsApp.</p>
+<p class="tt"><strong>Como funciona o teste grátis de 7 dias</strong></p>
 <ol class="sp">
-<li>Escolha o plano e o período.</li>
-<li>Crie sua conta e cadastre sua barbearia.</li>
-<li>Pague na página segura do Asaas (Pix, boleto ou cartão).</li>
-<li>Pagamento confirmado, o plano é liberado.</li>
+<li>Fale com a gente pelo WhatsApp e separe seus clientes fixos, com a data dos últimos cortes.</li>
+<li>A gente configura o CicloBarber junto com você.</li>
+<li>Cadastre o cartão. A 1ª cobrança só acontece depois dos 7 dias, e você pode cancelar antes sem pagar nada.</li>
 </ol>
+<p class="tt2">Prefere assinar agora, sem teste? Use o botão Assinar, crie sua conta e pague na página segura do Asaas (Pix, boleto ou cartão).</p>
 <div id="regras" hidden><ul><li>Cancele quando quiser, pelo app. O acesso vai até o fim do período já pago.</li><li>Reembolso integral em até 7 dias após a primeira contratação. Depois disso, não há reembolso proporcional, inclusive no plano anual.</li><li>Ao fim do período, a conta fica só para leitura por 30 dias, com opção de exportar seus dados. Depois, os dados são excluídos.</li><li>Suporte pelo WhatsApp em horário comercial (segunda a sexta, das 9h às 18h): resposta em até 1 dia útil no Essencial e em até 4 horas úteis no Profissional.</li></ul></div>
 </div>
-<p class="rv" style="text-align:center;color:var(--pr);font-size:.92rem;margin:10px auto 0;max-width:640px">Reembolso integral em até 7 dias após o primeiro pagamento, e cancelamento a qualquer momento pelo app. Detalhes nos <a href="/termos" style="color:var(--li)">Termos de Uso</a>.</p>
+<p class="rv" style="text-align:center;color:var(--pr);font-size:.92rem;margin:10px auto 0;max-width:640px">No teste grátis, cancele em até 7 dias e não pague nada. Depois da primeira cobrança, vale o reembolso integral em até 7 dias, e você cancela a qualquer momento pelo app. Detalhes nos <a href="/termos" style="color:var(--li)">Termos de Uso</a>.</p>
 </div></section>
 
 <section class="fin pat" id="contato"><div class="glow" aria-hidden="true"></div><div class="w fg">
 <div>
 <h2>Ficou com dúvida?</h2>
 <div class="faq4">
+<details><summary>Tem teste grátis?</summary><p>Tem. O teste dura 7 dias e começa depois de uma conversa com a gente pelo WhatsApp: você separa seus clientes fixos, com a data dos últimos cortes, e a gente configura tudo junto. Você cadastra o cartão, mas a primeira cobrança só acontece depois dos 7 dias, e você pode cancelar antes sem pagar nada.</p></details>
 <details><summary>Tem agenda?</summary><p>Tem. A barbearia marca os horários no CicloBarber, e cada horário concluído alimenta sozinho o retorno do cliente.</p></details>
 <details><summary>Preciso registrar os atendimentos?</summary><p>Sim. Quanto mais cortes registrados, mais precisa fica a visão de retorno de cada cliente.</p></details>
 <details><summary>Como ele sabe quem está atrasado?</summary><p>Compara o tempo desde o último corte com o ritmo habitual de cada cliente, a partir dos atendimentos que você registra.</p></details>
 <details><summary>Ele envia mensagens pelo WhatsApp?</summary><p>Ele sugere o texto e abre o WhatsApp com a mensagem pronta. O envio é feito por você, sem disparo automático.</p></details>
 <details><summary>Serve para quem trabalha sozinho?</summary><p>Sim. O plano Essencial foi pensado para o barbeiro autônomo.</p></details>
-<details><summary>Como faço para contratar?</summary><p>Escolha o plano e o período na seção de preços, crie sua conta e pague na página segura do Asaas.<span id="faq-aviso"> A contratação online abre em breve; até lá, fale com a equipe pelo WhatsApp.</span></p></details>
+<details><summary>Como faço para contratar?</summary><p>Para testar antes, fale com a gente pelo WhatsApp e peça o teste grátis de 7 dias. Para assinar direto, escolha o plano e o período na seção de preços, crie sua conta e pague na página segura do Asaas.<span id="faq-aviso"> A contratação online abre em breve; até lá, fale com a equipe pelo WhatsApp.</span></p></details>
 </div>
 <p style="margin-top:18px"><a class="btn p" href="#planos" data-cta="duvida_ver_planos">Ver planos e assinar</a></p>
 <p style="margin-top:10px"><a class="lk" href="#contato" data-wa data-cta="final_equipe">Prefere conversar? Fale com a equipe</a></p>
@@ -727,7 +734,7 @@ html:not(.mv) .cyc .arc{stroke-dashoffset:60}
    CONTACT_EMAIL : e-mail de contato exibido no rodapé (opcional).
    HERO_PHOTO    : URL de uma foto real de barbearia para o fundo do topo (opcional, com permissão de uso).
    TESTIMONIALS  : [{texto:"...", nome:"..."}] — só depoimentos REAIS. Vazio = a seção não aparece. */
-var CONFIG = Object.assign(window.CONFIG || {}, { APP_URL:"https://app.ciclobarber.com.br", SALES_OPEN:true, WHATSAPP_NUMBER:"5561996760101", WHATSAPP_MSG:"Olá! Quero contratar o CicloBarber.", CONTACT_EMAIL:"ciclo.barber.apoio@gmail.com", HERO_PHOTO:"", TESTIMONIALS:[] }); /* META_PIXEL_ID vem do arquivo pixel.js (constante única) */
+var CONFIG = Object.assign(window.CONFIG || {}, { APP_URL:"https://app.ciclobarber.com.br", SALES_OPEN:true, WHATSAPP_NUMBER:"5561996760101", WHATSAPP_MSG:"Olá! Quero contratar o CicloBarber.", WHATSAPP_MSG_TESTE:"Oi! Quero testar o CicloBarber grátis por 7 dias.", CONTACT_EMAIL:"ciclo.barber.apoio@gmail.com", HERO_PHOTO:"", TESTIMONIALS:[] }); /* META_PIXEL_ID vem do arquivo pixel.js (constante única) */
 var $ = function(i){ return document.getElementById(i); };
 var RM = false; /* decisão do proprietário: o movimento fica sempre ligado */
 $("y").textContent = new Date().getFullYear();
@@ -776,6 +783,8 @@ var waUrl = CONFIG.WHATSAPP_NUMBER ? "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.r
   $("regras").hidden = !so; $("vend-aviso").hidden = so; $("faq-aviso").hidden = so;
   apply(false);
 })();
+var testeUrl = CONFIG.WHATSAPP_NUMBER ? "https://wa.me/" + CONFIG.WHATSAPP_NUMBER.replace(/\D/g,"") + "?text=" + encodeURIComponent(CONFIG.WHATSAPP_MSG_TESTE) : "";
+document.querySelectorAll("[data-teste]").forEach(function(a){ if (testeUrl){ a.href = testeUrl; a.target = "_blank"; a.rel = "noopener"; } });
 document.querySelectorAll("[data-wa]").forEach(function(a){ if (waUrl){ a.href = waUrl; a.target = "_blank"; a.rel = "noopener"; } });
 if (waUrl){ var fab = $("wafab"); fab.href = waUrl; fab.classList.add("show"); }
 var ct = $("ct"), fmtTel = "";
